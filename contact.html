@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — CuraTech Consulting</title>
+  <meta name="description" content="Contact CuraTech Consulting about a Cúram SPM program, or write the HR director about careers.">
+  <meta name="theme-color" content="#0c3c6e">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=10">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html">
+        <img src="images/logo.png?v=7" alt="CuraTech Consulting, Solving your problems">
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="insights.html">Insights</a></li>
+        </ul>
+        <a class="btn btn-primary" href="contact.html" aria-current="page">Contact us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <header class="page-banner">
+      <img class="banner-photo" src="images/cta.jpg" alt="">
+      <div class="wrap banner-content">
+        <p class="crumbs"><a href="index.html">Home</a> / Contact</p>
+        <h1>Tell us about the program</h1>
+        <p>The form opens an email to contactus@curatechconsulting.ca. It does not store the message on a server. If you would rather write directly, use the addresses here.</p>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="wrap contact-layout">
+        <div>
+          <img src="images/about.jpg" alt="Colleagues meeting in an office">
+          <div class="people">
+            <article class="person-card">
+              <div class="avatar" aria-hidden="true">SG</div>
+              <p class="kicker">Program inquiries</p>
+              <h3>Sandesh Giriyammanavar</h3>
+              <p>Managing Director</p>
+              <a href="mailto:contactus@curatechconsulting.ca">contactus@curatechconsulting.ca</a>
+            </article>
+            <article class="person-card">
+              <div class="avatar" aria-hidden="true">GM</div>
+              <p class="kicker">Careers and staffing</p>
+              <h3>Geetanjali Morab</h3>
+              <p>HR Director</p>
+              <a href="mailto:support@curatechconsulting.ca">support@curatechconsulting.ca</a>
+            </article>
+          </div>
+        </div>
+
+        <div class="form-card" id="form">
+          <form id="contact-form" novalidate>
+            <div class="form-row">
+              <div>
+                <label for="firstName">First name</label>
+                <input id="firstName" name="firstName" type="text" autocomplete="given-name" aria-required="true" aria-describedby="firstName-error">
+                <p class="field-error" id="firstName-error" data-error-for="firstName"></p>
+              </div>
+              <div>
+                <label for="lastName">Last name</label>
+                <input id="lastName" name="lastName" type="text" autocomplete="family-name" aria-required="true" aria-describedby="lastName-error">
+                <p class="field-error" id="lastName-error" data-error-for="lastName"></p>
+              </div>
+            </div>
+            <div class="form-row">
+              <div>
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" aria-required="true" aria-describedby="email-error">
+                <p class="field-error" id="email-error" data-error-for="email"></p>
+              </div>
+              <div>
+                <label for="organization">Organization</label>
+                <input id="organization" name="organization" type="text" autocomplete="organization">
+              </div>
+            </div>
+            <div>
+              <label for="topic">What do you need?</label>
+              <select id="topic" name="topic">
+                <option value="">Select a topic</option>
+                <option value="implementation">Implementation and architecture</option>
+                <option value="integration">Custom development and integration</option>
+                <option value="modernization">Program modernization and workflow design</option>
+                <option value="upgrades">System upgrades and AI enablement</option>
+                <option value="compliance">Regulatory compliance and assurance</option>
+                <option value="education">Education and certification</option>
+                <option value="other">Something else</option>
+              </select>
+            </div>
+            <div>
+              <label for="message">Message</label>
+              <textarea id="message" name="message" aria-required="true" aria-describedby="message-error"></textarea>
+              <p class="field-error" id="message-error" data-error-for="message"></p>
+            </div>
+            <button class="btn btn-primary" type="submit">Compose email</button>
+            <p class="form-status" id="form-status" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <a href="index.html"><img class="footer-logo" src="images/logo.png?v=7" alt="CuraTech Consulting"></a>
+        <p>Cúram SPM consulting for government benefit programs.</p>
+      </div>
+      <div>
+        <h2>Visit</h2>
+        <ul>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="insights.html">Insights</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Write to us</h2>
+        <ul>
+          <li><a href="mailto:contactus@curatechconsulting.ca">contactus@curatechconsulting.ca</a></li>
+          <li><a href="mailto:support@curatechconsulting.ca">support@curatechconsulting.ca</a></li>
+        </ul>
+        <h2 class="footer-call">Call us</h2>
+        <ul>
+          <li><a href="tel:+14166667234">(+1) 416-666-7234</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap legal">
+      <p>© 2026 CuraTech Consulting Incorporated. Cúram™ is a trademark of Merative. CuraTech is an independent consultancy and is not affiliated with Merative.</p>
+    </div>
+  </footer>
+  <script src="js/main.js?v=2" defer></script>
+</body>
+</html>

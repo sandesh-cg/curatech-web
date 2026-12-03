@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Insights — CuraTech Consulting</title>
+  <meta name="description" content="Practice notes from CuraTech on Cúram upgrades, Azure Pipelines, and training for government program teams.">
+  <meta name="theme-color" content="#0c3c6e">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=10">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html">
+        <img src="images/logo.png?v=7" alt="CuraTech Consulting, Solving your problems">
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="insights.html" aria-current="page">Insights</a></li>
+        </ul>
+        <a class="btn btn-primary" href="contact.html">Contact us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <header class="page-banner">
+      <img class="banner-photo" src="images/banner.jpg" alt="">
+      <div class="wrap banner-content">
+        <p class="crumbs"><a href="index.html">Home</a> / Insights</p>
+        <h1>Practice notes, not a news feed</h1>
+        <p>Notes on how we approach upgrades, Azure delivery, and training. They describe the practice. They are not case studies, and they do not name a client.</p>
+      </div>
+    </header>
+
+    <div class="wrap">
+      <article class="article" id="upgrade-notes">
+        <img src="images/upgrades.jpg" alt="Office buildings, used here as a stand-in for a large program estate">
+        <div>
+          <p class="kicker">Upgrades</p>
+          <h2>A Cúram upgrade is a merge problem before it is a version number.</h2>
+          <p>Teams often treat an upgrade as the weekend the new Cúram release gets installed. On a customized estate, that weekend is the last step. The work that decides whether it succeeds is earlier: what you are running now, what the target release changes, and which custom code will not come across cleanly.</p>
+          <p>We break that into the pieces an upgrade actually contains. Assessment of the current release and custom footprint. A plan and an estimate the program can staff. Impact analysis so people know which customizations are touched. A code merge with a record of what was kept, dropped, or rewritten. A test strategy that covers the benefit rules, not only the install. Change management so caseworkers are not meeting the new release for the first time in production.</p>
+          <p>Tooling belongs in that sequence. Repeating impact checks and merge steps by hand is how upgrades slip. The goal is a path the program can run again the next time Merative ships a release, not a one-off rescue.</p>
+          <p><a href="services.html#upgrades">How we staff an upgrade</a></p>
+        </div>
+      </article>
+
+      <article class="article" id="pipelines">
+        <img src="images/devops.jpg" alt="Server racks in a data center">
+        <div>
+          <p class="kicker">DevOps</p>
+          <h2>Put the release path on Azure Pipelines before the next production weekend.</h2>
+          <p>Cúram programs accumulate manual steps: a build someone runs from a workstation, a deploy copied onto a local server, a batch kicked off because a file arrived, a masking job before a test refresh, a static content drop that is easy to forget. Each one is small. Together they are how production weekends get long, and how environments drift apart.</p>
+          <p>Microsoft Azure Pipelines can hold that path. We use them to automate build and deployment, including deployments aimed at local servers, and to run on-demand batch processes, data masking, and static content deployments from the same place.</p>
+          <p>Automation is also how a team gets faster at the unglamorous work: quality checks on every build, a shorter route when production breaks, test automation that does not depend on who is free, and releases that cut the time the system is down. The pipeline is not the point. A release the program can repeat is the point.</p>
+          <p><a href="services.html">See what we take on</a></p>
+        </div>
+      </article>
+
+      <article class="article" id="training">
+        <img src="images/education.jpg" alt="A training session in a classroom">
+        <div>
+          <p class="kicker">Education</p>
+          <h2>Training should leave the client team able to make the next change.</h2>
+          <p>A product tour teaches people that Cúram has many screens. It does not teach them how their benefit is configured, where the custom code lives, or what to check when a case does the wrong thing. After the consultants leave, that is the knowledge the program needs.</p>
+          <p>We run training as hands-on work with support from practitioners. People practice the tasks their roles actually include, with someone in the room who has built on the platform and can answer the question the exercise did not anticipate.</p>
+          <p>The useful test of a course is simple. When the next change arrives, can the client team scope it, trace it, and explain it? If the answer is still “call the vendor,” the training was a presentation.</p>
+          <p><a href="services.html#education">How education engagements work</a></p>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <a href="index.html"><img class="footer-logo" src="images/logo.png?v=7" alt="CuraTech Consulting"></a>
+        <p>Cúram SPM consulting for government benefit programs.</p>
+      </div>
+      <div>
+        <h2>Visit</h2>
+        <ul>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="insights.html">Insights</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Write to us</h2>
+        <ul>
+          <li><a href="mailto:contactus@curatechconsulting.ca">contactus@curatechconsulting.ca</a></li>
+          <li><a href="mailto:support@curatechconsulting.ca">support@curatechconsulting.ca</a></li>
+        </ul>
+        <h2 class="footer-call">Call us</h2>
+        <ul>
+          <li><a href="tel:+14166667234">(+1) 416-666-7234</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap legal">
+      <p>© 2026 CuraTech Consulting Incorporated. Cúram™ is a trademark of Merative. CuraTech is an independent consultancy and is not affiliated with Merative.</p>
+    </div>
+  </footer>
+  <script src="js/main.js?v=2" defer></script>
+</body>
+</html>
